@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+SHA256 59653597F335D1AD0C7C33E4C0B03E26F99EBEC6AE13F374BB44F8EB75F1CEA5  ParisHarrington.lean
+'ParisHarrington.block_iff' depends on axioms: [propext, Quot.sound]
+'ParisHarrington.infinite_ramsey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParisHarrington.compactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParisHarrington.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParisHarrington.generalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParisHarrington.paris_harrington' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code 0. Six axiom reports checked.
